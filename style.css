@@ -1,0 +1,102 @@
+#container {
+  width: 1000px;
+  height: 550px;
+  background-image: url("https://copilot.microsoft.com/th/id/BCO.e19b7667-8244-48d0-9b11-37e29f79c8bf.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 20px auto;
+}
+
+#calculator {
+  height: 520px;
+  width: 320px;
+  background: linear-gradient(135deg, #eaedef, #f9f9f9);
+  margin: 0 auto;
+  position: relative;
+  top: 15px;
+  border-radius: 15px;
+  box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px,
+              rgba(6, 24, 44, 0.65) 0px 4px 6px -1px,
+              rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+  transition: transform 0.3s ease;
+}
+
+#calculator:hover {
+  transform: scale(1.02);
+}
+
+#result {
+  height: 120px;
+}
+
+#history {
+  text-align: right;
+  height: 20px;
+  margin: 0 20px;
+  padding-top: 20px;
+  font-size: 15px;
+  color: #919191;
+}
+
+#output {
+  text-align: right;
+  height: 60px;
+  margin: 10px 20px;
+  font-size: 30px;
+}
+
+#keyboard {
+  height: 400px;
+}
+
+.operator, .number, .empty {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 15px;
+  float: left;
+  border-width: 1;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.empty {
+  border-width: 0;
+  background-color: transparent;
+  cursor: default;
+}
+
+.number {
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+  color: #fff;
+}
+
+.operator {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+  color: #fff;
+}
+
+.operator:active, .number:active {
+  font-size: 13px;
+  background-color: #919191;
+}
+
+.operator:hover, .number:hover {
+  opacity: 0.9;
+  transform: scale(1.1);
+}
+
+/* Special operator colors */
+button:nth-child(4) { background: linear-gradient(135deg, #20b2aa, #008b8b); font-size: 20px; }
+button:nth-child(8) { background: linear-gradient(135deg, #ffa500, #ff8c00); font-size: 20px; }
+button:nth-child(12){ background: linear-gradient(135deg, #f08080, #e57373); font-size: 20px; }
+button:nth-child(16){ background: linear-gradient(135deg, #7d93e0, #5c6bc0); font-size: 20px; }
+button:nth-child(20){ background: linear-gradient(135deg, #9477af, #6a1b9a); font-size: 20px; }
+
+/* Equals button highlight */
+#equals {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: #fff;
+}
